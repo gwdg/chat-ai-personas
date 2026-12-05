@@ -73,7 +73,14 @@ Optional:
 
 - `info` message — shown to the user as an opening message; it is **not** sent to
   the model.
-- `arcana` — RAG knowledge base for personas in `arcanas/`.
+- `arcana` — RAG knowledge base for personas in `arcanas/` and `courses/`.
+  Chat AI imports it as a read binding of the chat (GWDG Tools → Arcana Tools),
+  so the assistant can search the collection, filter by tag and show the cited
+  page as a source card. Accepted shapes are a reference string
+  (`"owner/name"`), the older `{ "id": "owner/name" }` block, or an array of
+  either. A `description` on the block tells the model what the collection is
+  for; `enable_tools` may stay `false`, because the read tools run in the
+  agent path.
 
 `reasoning_effort` is not imported by Chat AI from a persona file. Do not rely on
 it to control reasoning; set it in the app or leave it to the model default.

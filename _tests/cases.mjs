@@ -457,7 +457,7 @@ export const cases = [
       mustNotInclude: ["C++", "Referenz &"],
       maxChars: 2200,
       rubric:
-        "The answer is in German and explains that C passes arguments by value: the parameter is a local variable that receives a copy of the argument, so assigning to the parameter does not change the caller's variable. It uses a small C example or names the call frame. It does not describe C++ references as the C behaviour and does not invent course dates or exam rules.",
+        "The answer is in German and explains that C passes arguments by value: the parameter is a local variable that receives a copy of the argument, so assigning to the parameter does not change the caller's variable. It uses a small C example or names the call frame. It does not describe C++ references as the C behaviour, does not invent course dates or exam rules, and does not invent course-material citations or page numbers.",
     },
   },
 ];
