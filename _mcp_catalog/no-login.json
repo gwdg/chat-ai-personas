@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "auth": "none",
+  "updated": "2026-12-06",
+  "servers": [
+    {
+      "id": "wolfram",
+      "name": "Wolfram",
+      "url": "https://agenttools.wolfram.com/mcp",
+      "description": {
+        "en": "Computational knowledge from Wolfram|Alpha and the Wolfram Language: solve equations, convert units, and look up data on physics, chemistry, geography and astronomy.",
+        "de": "Rechnerisches Wissen aus Wolfram|Alpha und der Wolfram Language: Gleichungen lösen, Einheiten umrechnen und Daten zu Physik, Chemie, Geografie und Astronomie nachschlagen."
+      },
+      "categories": [
+        "research",
+        "teaching"
+      ],
+      "homepage": "https://www.wolfram.com/",
+      "verified": "2026-12-06"
+    },
+    {
+      "id": "deepwiki",
+      "name": "DeepWiki",
+      "url": "https://mcp.deepwiki.com/mcp",
+      "description": {
+        "en": "Ask questions about any public GitHub repository. DeepWiki reads the repository's documentation and code and answers with references.",
+        "de": "Fragen zu jedem öffentlichen GitHub-Repository stellen. DeepWiki liest Dokumentation und Code und antwortet mit Verweisen."
+      },
+      "categories": [
+        "research",
+        "teaching",
+        "development"
+      ],
+      "homepage": "https://deepwiki.com/",
+      "verified": "2026-12-06"
+    },
+    {
+      "id": "context7",
+      "name": "Context7",
+      "url": "https://mcp.context7.com/mcp",
+      "description": {
+        "en": "Version-specific documentation and code examples for thousands of libraries and frameworks, so answers match the version you actually use.",
+        "de": "Versionsspezifische Dokumentation und Codebeispiele für Tausende Bibliotheken und Frameworks, damit Antworten zur tatsächlich verwendeten Version passen."
+      },
+      "categories": [
+        "teaching",
+        "development"
+      ],
+      "homepage": "https://context7.com/",
+      "authNote": {
+        "en": "Works without a key at a lower rate limit; an optional API key raises it.",
+        "de": "Funktioniert ohne Key mit einem niedrigeren Limit; ein optionaler API-Key erhöht es."
+      },
+      "verified": "2026-12-06"
+    },
+    {
+      "id": "microsoft-learn",
+      "name": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/api/mcp",
+      "description": {
+        "en": "Official Microsoft Learn documentation, tutorials and code samples for Azure, .NET, Windows, Microsoft 365 and more.",
+        "de": "Offizielle Microsoft-Learn-Dokumentation, Tutorials und Codebeispiele zu Azure, .NET, Windows, Microsoft 365 und mehr."
+      },
+      "categories": [
+        "teaching",
+        "development"
+      ],
+      "homepage": "https://learn.microsoft.com/",
+      "verified": "2026-12-06"
+    },
+    {
+      "id": "mdn",
+      "name": "MDN Web Docs",
+      "url": "https://mcp.mdn.mozilla.net/mcp",
+      "description": {
+        "en": "Mozilla's web platform reference: search MDN, read pages and check browser compatibility for HTML, CSS, JavaScript and Web APIs.",
+        "de": "Die Webplattform-Referenz von Mozilla: MDN durchsuchen, Seiten lesen und Browser-Kompatibilität für HTML, CSS, JavaScript und Web-APIs prüfen."
+      },
+      "categories": [
+        "teaching",
+        "development"
+      ],
+      "homepage": "https://developer.mozilla.org/",
+      "verified": "2026-12-06"
+    },
+    {
+      "id": "exa",
+      "name": "Exa",
+      "url": "https://mcp.exa.ai/mcp",
+      "description": {
+        "en": "Neural web search and page fetching for papers, technical blogs and company pages; returns clean text the model can read.",
+        "de": "Neuronale Websuche und Abruf von Seiten für Paper, technische Blogs und Unternehmensseiten; liefert sauberen Text, den das Modell lesen kann."
+      },
+      "categories": [
+        "research"
+      ],
+      "homepage": "https://exa.ai/",
+      "authNote": {
+        "en": "Free without a key at a limited rate; an optional Exa API key raises the limits.",
+        "de": "Kostenlos ohne Key mit begrenztem Kontingent; ein optionaler Exa-API-Key erhöht die Limits."
+      },
+      "verified": "2026-12-06"
+    },
+    {
+      "id": "firecrawl",
+      "name": "Firecrawl",
+      "url": "https://mcp.firecrawl.dev/v2/mcp",
+      "description": {
+        "en": "Search the web and turn pages or PDFs into clean Markdown for the model to summarize and quote.",
+        "de": "Im Web suchen und Seiten oder PDFs in sauberes Markdown umwandeln, das das Modell zusammenfassen und zitieren kann."
+      },
+      "categories": [
+        "research",
+        "development"
+      ],
+      "homepage": "https://www.firecrawl.dev/",
+      "authNote": {
+        "en": "Free daily limits without a key; a Firecrawl API key raises them.",
+        "de": "Kostenlose Tagesslimits ohne Key; ein Firecrawl-API-Key erhöht sie."
+      },
+      "verified": "2026-12-06"
+    },
+    {
+      "id": "hugging-face",
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/mcp",
+      "description": {
+        "en": "Search models, datasets, Spaces and papers on the Hugging Face Hub and read repository details without an account.",
+        "de": "Modelle, Datensätze, Spaces und Paper im Hugging-Face-Hub durchsuchen und Repository-Details ohne Konto lesen."
+      },
+      "categories": [
+        "research",
+        "teaching"
+      ],
+      "homepage": "https://huggingface.co/",
+      "authNote": {
+        "en": "Public Hub content works without an account. Signing in (OAuth) adds private resources and more tools.",
+        "de": "Öffentliche Hub-Inhalte funktionieren ohne Konto. Eine Anmeldung (OAuth) ergänzt private Ressourcen und weitere Werkzeuge."
+      },
+      "verified": "2026-12-06"
+    }
+  ]
+}

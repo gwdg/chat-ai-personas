@@ -1,4 +1,7 @@
 node_modules/
 _tests/report.json
 _tests/report.md
+_mcp_catalog/sync-report.json
+_mcp_catalog/sync-report.md
+_mcp_catalog/candidates.json
 .env

@@ -6,6 +6,7 @@ This repository contains JSON files that define various personas for use in [Cha
   - [Introduction](#introduction)
   - [Usage](#usage)
   - [File Structure](#file-structure)
+  - [MCP Server Catalog](#mcp-server-catalog)
   - [Contributing](#contributing)
   - [Notable Personas](#notable-personas)
   - [License](#license)
@@ -50,6 +51,7 @@ chat-ai-personas/
 ├── research/           reading, glossaries, document analysis, SVG
 ├── translation/        translators
 ├── writing/            writing, rewriting, proofreading, summarizing
+├── _mcp_catalog/       public MCP server list for Chat AI
 ├── _tests/             LLM-as-judge test suite
 ├── assistant.json      general assistant
 ├── gwdg-support.json   GWDG support bot
@@ -73,6 +75,9 @@ chat-ai-personas/
 - `research/`: Research, reading, glossary, document analysis, SVG generation.
 - `translation/`: Translators.
 - `writing/`: Writing, rewriting, proofreading, summarizing, prompt optimization.
+- `_mcp_catalog/`: The public MCP server list that Chat AI shows when adding a
+  server. One JSON file per authentication kind; see
+  [`_mcp_catalog/README.md`](_mcp_catalog/README.md).
 - `_tests/`: LLM-as-judge test suite for every persona.
 - `PERSONAS.md`: The complete catalog of every persona.
 - `README.md`: This file.
@@ -127,6 +132,22 @@ node _tests/run.mjs --config ../secrets/back.json --case <case-id>
 
 See [_tests/README.md](_tests/README.md) for usage and
 [_tests/HOW_IT_WORKS.md](_tests/HOW_IT_WORKS.md) for internals.
+
+## MCP Server Catalog
+
+Chat AI can connect to remote MCP servers. The **Add MCP server** dialog shows a
+curated list of public servers for research, teaching and development, grouped by
+whether they need no account, an API key, a personal token or an OAuth sign-in.
+Chat AI fetches the list from [`_mcp_catalog/`](_mcp_catalog/) directly, so an
+entry can change without an app release.
+
+The list is deliberately small: a server has to be reachable from a browser with
+Streamable HTTP and CORS, and an OAuth provider must accept the deployment's
+callback URL during dynamic client registration. That excludes local `npx`
+servers and providers that only allow their own connector origins. The folder's
+[README](_mcp_catalog/README.md) documents the format, the
+live check (`npm run mcp:check`) and the discovery helper for the official MCP
+registry (`npm run mcp:discover -- --search <terms>`).
 
 ## Contributing
 

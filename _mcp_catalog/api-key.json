@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "auth": "api-key",
+  "updated": "2026-12-06",
+  "servers": [
+    {
+      "id": "assemblyai",
+      "name": "AssemblyAI",
+      "url": "https://mcp.assemblyai.com/mcp",
+      "description": {
+        "en": "Transcribe public audio and video URLs, then summarize or search the transcript — useful for interviews, lectures and podcasts.",
+        "de": "Öffentliche Audio- und Video-URLs transkribieren und das Transkript zusammenfassen oder durchsuchen – nützlich für Interviews, Vorlesungen und Podcasts."
+      },
+      "categories": [
+        "research",
+        "teaching"
+      ],
+      "homepage": "https://www.assemblyai.com/",
+      "authHint": {
+        "en": "Create an AssemblyAI API key and paste it after \"Bearer \".",
+        "de": "Einen AssemblyAI-API-Key erstellen und hinter „Bearer “ einfügen."
+      },
+      "authUrl": "https://www.assemblyai.com/dashboard/signup",
+      "authValuePrefix": "Bearer ",
+      "verified": "2026-12-06"
+    }
+  ]
+}

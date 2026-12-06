@@ -30,6 +30,7 @@ chat-ai-personas/
 ├── gwdg-support.json   GWDG support bot
 ├── PERSONAS.md         complete persona catalog
 ├── README.md           user-facing introduction
+├── _mcp_catalog/       public MCP server list for Chat AI
 ├── _tests/             LLM-as-judge test suite
 └── AGENTS.md           this file
 ```
@@ -186,6 +187,37 @@ Guidelines:
 - Prefer self-contained personas over ones that depend on a specific UI feature
   that Chat AI does not provide.
 
+## MCP server catalog
+
+`_mcp_catalog/` is a second deliverable of this repository: Chat AI's **Add MCP
+server** dialog fetches it from `raw.githubusercontent.com` (six-hour browser
+cache). It is not a persona and is not imported as one. The leading underscore
+keeps it out of the persona browser. `_mcp_catalog/README.md` is the full
+reference; the rules that matter while editing:
+
+- One file per authentication kind: `no-login.json`, `api-key.json`,
+  `token.json`, `oauth.json`. Categories (`research`, `teaching`, `development`)
+  are per entry.
+- Only remote HTTPS servers that speak **Streamable HTTP** and allow CORS from
+  an arbitrary deployment origin. No stdio/`npx`. OAuth entries are addable,
+  but their authorization server must support dynamic client registration and
+  accept the deployment's `https://<origin>/oauth-callback.html` redirect URI.
+- Every entry has an English and a German description, a purpose that names what
+  the tools do, and an honest note about accounts, keys and hard limits.
+- `api-key.json` and `token.json` entries need `authHint`, `authUrl` and
+  `authValuePrefix` (`"Bearer "`). Never store a real key, token or other
+  secret in any file.
+- OAuth tokens live in the browser's `localStorage`, never in these files. A
+  user adds an OAuth server and signs in from the catalog or its options menu;
+  the app stores the registration and tokens per server URL.
+- `npm run test:catalog` is the offline check. `npm run mcp:check` probes the
+  live services (CORS preflight, `initialize`, `tools/list`); `npm run mcp:sync`
+  refreshes the `verified` dates only after a successful check.
+  `npm run mcp:discover -- --search <terms>` prints candidates from the official
+  MCP registry and never merges them automatically.
+- Do not rename this folder or the four file names without changing
+  `front/src/utils/mcpCatalog.js` in the Chat AI repository in the same change.
+
 ## Definition of done
 
 - [ ] Persona is valid JSON with `title`, `subtitle`, system message, model, and
@@ -199,6 +231,8 @@ Guidelines:
 - [ ] `node _tests/run.mjs --dry-run` passes.
 - [ ] The new case has been run and its result is understood.
 - [ ] New category is documented in `PERSONAS.md` and `README.md`.
+- [ ] For an MCP catalog change: `npm run test:catalog` passes, the entry is in
+      the right auth file, and `npm run mcp:check` was run with network access.
 - [ ] No secrets, personal data, or generated reports are included.
 
 ## Git

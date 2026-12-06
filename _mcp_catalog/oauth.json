@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "auth": "oauth",
+  "updated": "2026-12-06",
+  "servers": [
+    {
+      "id": "notion",
+      "name": "Notion",
+      "url": "https://mcp.notion.com/mcp",
+      "description": {
+        "en": "Search and read Notion pages and databases, for course notes, project documentation and shared reading lists.",
+        "de": "Notion-Seiten und -Datenbanken durchsuchen und lesen, für Vorlesungsnotizen, Projektdokumentation und gemeinsame Leselisten."
+      },
+      "categories": [
+        "teaching",
+        "research"
+      ],
+      "homepage": "https://www.notion.com/",
+      "verified": "2026-12-06"
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "url": "https://mcp.linear.app/mcp",
+      "description": {
+        "en": "Find and update Linear issues and projects from the chat.",
+        "de": "Linear-Issues und -Projekte aus dem Chat finden und aktualisieren."
+      },
+      "categories": [
+        "development"
+      ],
+      "homepage": "https://linear.app/",
+      "verified": "2026-12-06"
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian",
+      "url": "https://mcp.atlassian.com/v1/mcp",
+      "description": {
+        "en": "Read and edit Jira issues and Confluence pages, for software projects and course wikis.",
+        "de": "Jira-Issues und Confluence-Seiten lesen und bearbeiten, für Softwareprojekte und Kurs-Wikis."
+      },
+      "categories": [
+        "development"
+      ],
+      "homepage": "https://www.atlassian.com/",
+      "verified": "2026-12-06"
+    },
+    {
+      "id": "openalex",
+      "name": "OpenAlex",
+      "url": "https://mcp.openalex.org/mcp",
+      "description": {
+        "en": "Search the OpenAlex scholarly graph: works, authors, institutions and citations.",
+        "de": "Den wissenschaftlichen Graphen von OpenAlex durchsuchen: Werke, Autorinnen und Autoren, Institutionen und Zitationsbeziehungen."
+      },
+      "categories": [
+        "research"
+      ],
+      "homepage": "https://openalex.org/",
+      "verified": "2026-12-06"
+    },
+    {
+      "id": "replicate",
+      "name": "Replicate",
+      "url": "https://mcp.replicate.com/mcp",
+      "description": {
+        "en": "Explore and run machine-learning models hosted on Replicate.",
+        "de": "Auf Replicate gehostete Machine-Learning-Modelle erkunden und ausführen."
+      },
+      "categories": [
+        "research",
+        "development"
+      ],
+      "homepage": "https://replicate.com/",
+      "verified": "2026-12-06"
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "url": "https://mcp.canva.com/mcp",
+      "description": {
+        "en": "Find, create and edit Canva designs such as presentations, posters and teaching materials.",
+        "de": "Canva-Designs wie Präsentationen, Poster und Lehrmaterialien finden, erstellen und bearbeiten."
+      },
+      "categories": [
+        "teaching",
+        "development"
+      ],
+      "homepage": "https://www.canva.com/",
+      "verified": "2026-12-06"
+    },
+    {
+      "id": "clickup",
+      "name": "ClickUp",
+      "url": "https://mcp.clickup.com/mcp",
+      "description": {
+        "en": "Read and update ClickUp tasks, docs and projects from the chat.",
+        "de": "ClickUp-Aufgaben, Dokumente und Projekte aus dem Chat lesen und aktualisieren."
+      },
+      "categories": [
+        "teaching",
+        "development"
+      ],
+      "homepage": "https://clickup.com/",
+      "verified": "2026-12-06"
+    }
+  ]
+}

@@ -5,6 +5,10 @@
   "scripts": {
     "test": "node _tests/run.mjs",
     "test:list": "node _tests/run.mjs --list",
-    "test:dry": "node _tests/run.mjs --dry-run"
+    "test:dry": "node _tests/run.mjs --dry-run",
+    "test:catalog": "node --test _tests/catalog.test.mjs",
+    "mcp:check": "node _mcp_catalog/sync.mjs",
+    "mcp:sync": "node _mcp_catalog/sync.mjs --write",
+    "mcp:discover": "node _mcp_catalog/registry.mjs"
   }
 }
