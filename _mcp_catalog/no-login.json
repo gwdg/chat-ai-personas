@@ -138,6 +138,25 @@
         "de": "Öffentliche Hub-Inhalte funktionieren ohne Konto. Eine Anmeldung (OAuth) ergänzt private Ressourcen und weitere Werkzeuge."
       },
       "verified": "2026-12-06"
+    },
+    {
+      "id": "health-vietnam",
+      "name": "Health Vietnam",
+      "url": "https://healthvietnam.com/mcp",
+      "description": {
+        "en": "Search Vietnamese/English clinical health guides, medical hubs, and run WHO Asia-Pacific BMI/TDEE or CKD-EPI 2021, ADAG HbA1c, and FIB-4 calculations without an account.",
+        "de": "Durchsuchen Sie vietnamesisch/englische medizinische Leitfäden und Fachportale und führen Sie Berechnungen für WHO-Asia-Pacific-BMI/TDEE, CKD-EPI 2021, ADAG-HbA1c und FIB-4 ohne Konto durch."
+      },
+      "categories": [
+        "research",
+        "teaching"
+      ],
+      "homepage": "https://github.com/healthvietnam/healthvietnam.com",
+      "authNote": {
+        "en": "Works without an account or API key. Read-only informational tools only; not diagnostic and do not send personal health information.",
+        "de": "Funktioniert ohne Konto oder API-Schlüssel. Nur schreibgeschützte Informationswerkzeuge; nicht diagnostisch und keine personenbezogenen Gesundheitsdaten senden."
+      },
+      "verified": "2026-12-19"
     }
   ]
 }
